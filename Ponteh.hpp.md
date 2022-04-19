@@ -10,7 +10,8 @@ Agora, inclua ele no seu programa com `#include "Path/To/File/Ponteh.hpp"` lembr
 ### Definindo uma ponteh:
 
 Essa biblioteca gerencia diferentes pontes por meio da classe `Ponteh`. Para utilizar sua ponte h, e necessario que voce primeiro a defina da seguinte forma:
-`Ponteh *nomeDaSuaPonte = new Ponteh(pino1,pino2,pino3,pino4,pinoA,pinoB)` onde `nomeDaSuaPonte` pode ser um nome qualquer e os pinos sao os pinos que voce esta utilizando para I1, I2, I3, I4, ENA e ENB, respectivamente, na sua ponteh.
+`Ponteh *nomeDaSuaPonte = new Ponteh(pino1,pino2,pino3,pino4,pinoA,pinoB)`
+ onde `nomeDaSuaPonte` pode ser um nome qualquer e os pinos sao os pinos que voce esta utilizando para I1, I2, I3, I4, ENA e ENB, respectivamente, na sua ponteh.
 
 ### Usando a ponteh:
 

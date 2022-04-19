@@ -35,3 +35,7 @@ Sua ponteH possui 6 diferentes funcoes que voce pode chamar:
 **NOTA:** `right()` e `left()` utilizam as curvas da propria ponteh. Caso necessite de uma curva costumizada, utilize as funcoes `setSpeedLeftSide(int speed)` e `setSpeedRightSide(int speed)` para contrui-la.
 
 Para chamar uma das funcoes acima, utilize `nomeDaSuaPonte->funcao(parametro)` onde `funcao(parametro)` eh a funcao que vc quer, e o parameteo que ela recebe (que pode ser nada) e `nomeDaSuaPonte` e a ponte que definimos ateriormente
+
+**NOTA:** Caso seu programa NUNCA mais for utilizar uma ponteh, lembre-se de executar
+
+`delete nomeDaSuaPonte;`

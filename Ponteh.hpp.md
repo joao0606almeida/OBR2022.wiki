@@ -3,7 +3,7 @@
 Essa biblioteca facilita o controlamento da ponteh modelo L298N, servindo como uma abstracao para os inputs definidos na [data sheet](https://www.sparkfun.com/datasheets/Robotics/L298_H_Bridge.pdf). Funcionamento com outros modelos e comportamento nao intencional, e pode vim a parar a qualquer momento. 
 ## Usando a biblioteca
 
-Primeiramente, faça o download do arquivo Ponteh.hpp neste [link](https://github.com/joao0606almeida/OBR2022/releases/tag/v0.1)
+Primeiramente, faça o download do arquivo Ponteh.hpp neste [link](https://github.com/joao0606almeida/OBR2022/releases/tag/v0.1.1)
 
 Agora, inclua ele no seu programa com `#include "Path/To/File/Ponteh.hpp"` lembrando de substituir "path/to/file" com o caminho para o arquivo a partir de seu arquivo .ino.
 

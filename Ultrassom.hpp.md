@@ -22,4 +22,4 @@ Utilize a seguinte forma para obter a distancia medida pelo sensor (float):
 
 **NOTA:** Caso seu programa NUNCA mais for usar um sensor, nao esqueca de executar:
 
-`delete nomeDoSeSensor`
+`delete nomeDoSeSensor;`

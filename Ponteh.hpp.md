@@ -28,7 +28,7 @@ Sua ponteH possui 6 diferentes funcoes que voce pode chamar:
 
 `right()` - executa uma curva para direita.
 
-`left(int speed)` - executa uma curva para a esquerda.
+`left()` - executa uma curva para a esquerda.
 
 **NOTA:** Caso deseje parar, sete a velocidade para 0. 
 

@@ -2,7 +2,7 @@
 Essa biblioteca facilita o controlamento de qualuqer sensor infravermelho, desde qie seu input seja um UNICO pino alalogico.
 ## Usando a biblioteca
 
-Primeiramente, faça o download do arquivo Infrared.hpp neste [link](https://github.com/joao0606almeida/OBR2022/releases/tag/v0.2)
+Primeiramente, faça o download do arquivo Infrared.hpp neste [link](https://github.com/joao0606almeida/OBR2022/releases/tag/v0.2-alpha)
 
 Agora, inclua ele no seu programa com `#include "Path/To/File/Infrared.hpp"` lembrando de substituir "path/to/file" com o caminho para o arquivo a partir de seu arquivo .ino.
 

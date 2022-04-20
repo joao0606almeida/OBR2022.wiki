@@ -17,8 +17,8 @@ onde `nomeDoSeuSensor` pode ser um nome qualquer e `Trigger` e `Echo` saos respe
 
 ### Usando o Sensor:
 
-Utilize a seguinte forma para obter a distancia medida pelo sensor (float):
-`nomeDoSeuSensor->measureDistance();`
+Utilize a seguinte forma para obter a distancia medida pelo sensor (float, em centimetros):
+`nomeDoSeuSensor->read();`
 
 **NOTA:** Caso seu programa NUNCA mais for usar um sensor, nao esqueca de executar:
 

@@ -11,7 +11,7 @@ Agora, inclua ele no seu programa com `#include "Path/To/File/Ultrassom.hpp"` le
 
 Essa biblioteca gerencia diferentes pontes por meio da classe `Sensor`. Para utilizar seu HC-SR04, e necessario que voce primeiro o defina da seguinte forma:
 
-`Sensor *nomeDoSeuSensor = new Sensor(Trigger, Echo)`
+`UltrassonicSensor *nomeDoSeuSensor = new UltrassonicSensor(Trigger, Echo)`
 
 onde `nomeDoSeuSensor` pode ser um nome qualquer e `Trigger` e `Echo` saos respectivamente os inteiros que representam os pinos trigger e echo.
 

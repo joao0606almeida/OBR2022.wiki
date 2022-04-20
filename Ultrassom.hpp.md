@@ -20,6 +20,8 @@ onde `nomeDoSeuSensor` pode ser um nome qualquer e `Trigger` e `Echo` saos respe
 Utilize a seguinte forma para obter a distancia medida pelo sensor (float, em centimetros):
 `nomeDoSeuSensor->read();`
 
+voce tambem pode obter os pinos de um dado sensor com `getEcho()` e `getTrigger()`. Essas funcoes retornam um `byte` e devem ser chamados da mesma forma que `read()`
+
 **NOTA:** Caso seu programa NUNCA mais for usar um sensor, nao esqueca de executar:
 
 `delete nomeDoSeSensor;`

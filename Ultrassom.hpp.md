@@ -3,7 +3,7 @@
 Essa biblioteca facilita o controlamento de sensores ultrassonicos HC-SR04, servindo como uma abstracao para os inputs definidos na [data sheet](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf). Funcionamento com outros modelos e comportamento nao intencional, e pode vim a parar a qualquer momento. 
 ## Usando a biblioteca
 
-Primeiramente, faça o download do arquivo Ultrassom.hpp neste [link](https://github.com/joao0606almeida/OBR2022/releases/tag/v0.1.1)
+Primeiramente, faça o download do arquivo Ultrassom.hpp neste [link](https://github.com/joao0606almeida/OBR2022/releases/tag/v0.2)
 
 Agora, inclua ele no seu programa com `#include "Path/To/File/Ultrassom.hpp"` lembrando de substituir "path/to/file" com o caminho para o arquivo a partir de seu arquivo .ino.
 
